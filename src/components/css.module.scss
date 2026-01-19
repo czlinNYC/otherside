@@ -1,0 +1,22 @@
+@use "../app/globals.scss";
+
+.main {
+	height: 38px;
+	@extend .bgct;
+}
+
+.button {
+
+	@extend .bcp;
+	@extend .ml10; 
+	@extend .mr10; 
+	@extend .cntr;
+	@extend .pl3;
+	@extend .pr3;
+	@extend .ft10;
+	@extend .flx-r;
+	@extend .blue;
+}
+.button:hover {
+	cursor: pointer
+}

@@ -1,0 +1,9 @@
+@use "./globals.scss";
+
+
+.home {
+	min-height: calc(100% - 100px);
+	flex: 1;
+	@extend .-green;
+	@extend .flx-c;
+}
